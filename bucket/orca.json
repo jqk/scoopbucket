@@ -1,10 +1,10 @@
 {
-    "version": "1.4.281",
+    "version": "1.4.282",
     "description": "Orca - A screenshot tool with AI-powered analysis",
     "homepage": "https://github.com/stablyai/orca",
     "license": "MIT",
-    "url": "https://github.com/stablyai/orca/releases/download/v1.4.281/orca-windows-setup.exe",
-    "hash": "e7b989c672610e63eab88b57799fdb93d299403b394f22823e97055ac843d2cd",
+    "url": "https://github.com/stablyai/orca/releases/download/v1.4.282/orca-windows-setup.exe",
+    "hash": "15194cf0c59c05c627f0a0c9464226cd0a8f87cdd3fefac755991c40f948076a",
     "installer": {
         "script": [
             "Expand-7zipArchive -Path \"$dir\\$fname\" -Removal",
