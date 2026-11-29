@@ -1,11 +1,11 @@
 {
-    "version": "0.6.71",
+    "version": "0.6.72",
     "description": "岛仔 Daozai: Rust-built Windows desktop info island (music lyrics, mail codes, schedule reminders, todos and AI quota).",
     "homepage": "https://github.com/Renly1994/xiaotang-daozai",
     "license": "MIT",
-    "url": "https://github.com/Renly1994/xiaotang-daozai/releases/download/v0.6.71/Daozai-v0.6.71-windows-x64.zip",
-    "hash": "fa0d3d0ee029a1876447dc18008d0423eb326db0b6f409be6611501b5bb338fb",
-    "extract_dir": "Daozai-v0.6.71-windows-x64",
+    "url": "https://github.com/Renly1994/xiaotang-daozai/releases/download/v0.6.72/Daozai-v0.6.72-windows-x64.zip",
+    "hash": "8257e926b8d825487b1dd4f65123317217b5d81924badfe6b68a50998c12a03b",
+    "extract_dir": "Daozai-v0.6.72-windows-x64",
     "shortcuts": [
         [
             "daozai.exe",
