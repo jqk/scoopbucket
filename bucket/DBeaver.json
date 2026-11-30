@@ -15,11 +15,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://dbeaver.io/files/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.zip",
+            "url": "https://v4.gh-proxy.org/https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.zip",
             "hash": "ae9001ee2fc8a7caf37a505289b39c38d0603c5563376acc366c4d723a293797"
         },
         "arm64": {
-            "url": "https://dbeaver.io/files/26.3.0/dbeaver-ce-26.3.0-windows-aarch64.zip",
+            "url": "https://v4.gh-proxy.org/https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-aarch64.zip",
             "hash": "03796f0337c90a8b42e6b71ca56d3dee7dd7d620bbb69577adff0467cdfcaff8"
         }
     },
@@ -44,14 +44,11 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://dbeaver.io/files/$version/dbeaver-ce-$version-windows-x86_64.zip"
+                "url": "https://github.com/dbeaver/dbeaver/releases/download/$version/dbeaver-ce-$version-windows-x86_64.zip"
             },
             "arm64": {
-                "url": "https://dbeaver.io/files/$version/dbeaver-ce-$version-windows-aarch64.zip"
+                "url": "https://github.com/dbeaver/dbeaver/releases/download/$version/dbeaver-ce-$version-windows-aarch64.zip"
             }
-        },
-        "hash": {
-            "url": "$baseurl/checksum/$basename.sha256"
         }
     }
 }
