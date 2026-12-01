@@ -1,5 +1,5 @@
 {
-    "version": "0.13.0",
+    "version": "0.14.0",
     "description": "A modern, high-performance, and lightweight WSL instance management dashboard",
     "homepage": "https://github.com/owu/wsl-dashboard",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/owu/wsl-dashboard/releases/download/v0.13.0/wsldashboard.0.13.0.portable.x64.zip",
-            "hash": "804f7f047f723031124c87765c659fabcba9784a5874e170746935984ee5d19d"
+            "url": "https://github.com/owu/wsl-dashboard/releases/download/v0.14.0/wsldashboard.0.14.0.portable.x64.zip",
+            "hash": "b7ae49be8dd777edaf38989aed5a62ab944662f7ac1343c88f39e3cb31a1af59"
         },
         "arm64": {
-            "url": "https://github.com/owu/wsl-dashboard/releases/download/v0.13.0/wsldashboard.0.13.0.portable.arm64.zip",
-            "hash": "0060945befdf122a6ae383667758f1478bbbc0659efff6324e8158dca3d31f0e"
+            "url": "https://github.com/owu/wsl-dashboard/releases/download/v0.14.0/wsldashboard.0.14.0.portable.arm64.zip",
+            "hash": "d4fe991d717d3c419d76c70eceae8c73fa1d4ed8a63b980ac7ea5892efe2c0d9"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\\wsldashboard.*.exe\" | Rename-Item -NewName \"wsldashboard.exe\"",
