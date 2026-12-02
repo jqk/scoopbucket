@@ -1,10 +1,10 @@
 {
     "homepage": "https://github.com/shadow1ng/fscan",
     "description": "An intranet comprehensive scanning tool.",
-    "version": "2.2.2",
+    "version": "2.2.3",
     "license": "Mit",
-    "url": "https://github.com/shadow1ng/fscan/releases/download/v2.2.2/fscan_2.2.2_windows_x64.exe",
-    "hash": "34973a25a3d67077fccd687a46bf6ad737ecac7ea6133a5993915901f193114a",
+    "url": "https://github.com/shadow1ng/fscan/releases/download/v2.2.3/fscan_2.2.3_windows_x64.exe",
+    "hash": "f286b394669d33ea5af3800fce6cae932bb06feffddf9d29e7e7d6a1033864ee",
     "bin": "fscan.exe",
     "shortcuts": [
         [
