@@ -1,0 +1,45 @@
+{
+    "version": "0.3.0",
+    "description": "Tiny, fast container runtime for Windows, macOS and Linux; a Docker Desktop replacement driven by the docker CLI.",
+    "homepage": "https://github.com/libracoder/kiri",
+    "license": "Apache-2.0",
+    "notes": [
+        "Kiri requires WSL 2 on Windows 10/11 (x64 or Arm).",
+        "The first run runs Kiri's own setup, which installs the engine into WSL, copies kiri-win.exe to %LOCALAPPDATA%\\Kiri, and adds its Docker CLI to PATH from there."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/libracoder/kiri/releases/download/v0.3.0/Kiri-0.3.0-x86_64.msi",
+            "hash": "54a4908b9d8818cf6d5c6d9d4e4574513bf67e04463794c4587c68d6a83c5de7"
+        },
+        "arm64": {
+            "url": "https://github.com/libracoder/kiri/releases/download/v0.3.0/Kiri-0.3.0-arm64.msi",
+            "hash": "ea0429774511c8076e73836203a08db44ea03c6a850482b2e54298b4aa4b0451"
+        }
+    },
+    "extract_dir": "LocalApp\\Kiri",
+    "bin": "bin\\kiri.exe",
+    "shortcuts": [
+        [
+            "kiri-win.exe",
+            "Kiri"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/libracoder/kiri/releases/download/v$version/Kiri-$version-x86_64.msi",
+                "hash": {
+                    "url": "https://github.com/libracoder/kiri/releases/download/v$version/SHA256SUMS"
+                }
+            },
+            "arm64": {
+                "url": "https://github.com/libracoder/kiri/releases/download/v$version/Kiri-$version-arm64.msi",
+                "hash": {
+                    "url": "https://github.com/libracoder/kiri/releases/download/v$version/SHA256SUMS"
+                }
+            }
+        }
+    }
+}
