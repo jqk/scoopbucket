@@ -1,4 +1,5 @@
 on:
+  workflow_dispatch:
   schedule:
     # GitHub cron uses UTC; Beijing time is UTC+8.
     # 07:00-19:00 Beijing -> 23:00-11:00 UTC, run every hour
