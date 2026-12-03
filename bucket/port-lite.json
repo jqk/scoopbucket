@@ -14,7 +14,7 @@
     ],
     "checkver": {
         "github": "https://github.com/fengfengzhidao/port_lite",
-        "regex": "v([\\d.]+)"
+        "regex": "tag/v([\\d.]+)"
     },
     "autoupdate": {
         "url": "https://github.com/fengfengzhidao/port_lite/releases/download/v$version/PortLite-v$version-windows-amd64.zip"

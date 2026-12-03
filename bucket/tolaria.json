@@ -20,7 +20,7 @@
     ],
     "checkver": {
         "github": "https://github.com/refactoringhq/tolaria",
-        "regex": "(?:v|V)?(\\d{4})-(0?)(\\d{1,2})-(0?)(\\d{1,2})",
+        "regex": "Tolaria v(\\d{4})-(0?)(\\d{1,2})-(0?)(\\d{1,2})",
         "replace": "${1}.${3}.${5}"
     },
     "autoupdate": {

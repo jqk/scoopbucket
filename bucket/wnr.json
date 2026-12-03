@@ -46,7 +46,7 @@
     ],
     "checkver": {
         "github": "https://github.com/RoderickQiu/wnr",
-        "regex": "(?:v|V)?([\\w.-]+)"
+        "regex": "/releases/tag/(?:v|V)?([\\w.-]+)"
     },
     "autoupdate": {
         "architecture": {

@@ -23,7 +23,7 @@
     ],
     "checkver": {
         "github": "https://github.com/regisx001/Worklog",
-        "regex": "app-v([\\d.]+)"
+        "regex": "releases/tag/app-v([\\d.]+)"
     },
     "autoupdate": {
         "architecture": {
