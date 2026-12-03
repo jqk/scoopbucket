@@ -1,5 +1,5 @@
 {
-    "version": "0.14.1",
+    "version": "0.15.0",
     "description": "Metasequoia IME, an open-source Chinese IME for Windows 10/11 built on TSF, supporting full pinyin / double pinyin / Wubi, auxiliary codes, and AI-powered suggestions",
     "homepage": "https://github.com/metasequoiaime/MSIME-Windows",
     "license": "GPL-3.0-only",
@@ -10,8 +10,8 @@
         "After install, switch to 'Metasequoia IME' with Win+Space; settings are reachable from the Start Menu entry 'Metasequoia IME'.",
         "scoop uninstall removes the data directory along with the official uninstaller; back up persist\\msime\\data first if you want to keep it."
     ],
-    "url": "https://github.com/metasequoiaime/msime-windows/releases/download/v0.14.1/MetasequoiaIME_Setup_v0.14.1.exe",
-    "hash": "df094fd41f838d457f3461d231cd7dbc1a75de29dad535a809c28cd2121aa20f",
+    "url": "https://github.com/metasequoiaime/msime-windows/releases/download/v0.15.0/MetasequoiaIME_Setup_v0.15.0.exe",
+    "hash": "f1a8fcc1d33dbb708fd161ed52040b3d45ae52582ce6bc540a4defa3cecfea0a",
     "installer": {
         "script": [
             "if (-not (Test-Path \"$persist_dir\\data\")) { New-Item -ItemType Directory -Path \"$persist_dir\\data\" -Force | Out-Null }",
