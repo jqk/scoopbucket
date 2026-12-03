@@ -14,12 +14,12 @@
     ],
     "checkver": {
         "github": "https://github.com/shadow1ng/fscan",
-        "regex": "/releases/tag/(?:v|V)?([\\w.-]+)"
+        "regex": "(?:v|V)?([\\w.-]+)"
     },
     "autoupdate": {
         "hash": {
             "url": "https://github.com/shadow1ng/fscan/releases/download/v$version/checksums.txt",
-            "regex": "$base64\\s+ fscan.exe"
+            "regex": "$base64\\s+fscan_[\\w.]+_windows_x64\\.exe"
         },
         "url": "https://github.com/shadow1ng/fscan/releases/download/v$version/fscan_$version_windows_x64.exe"
     }

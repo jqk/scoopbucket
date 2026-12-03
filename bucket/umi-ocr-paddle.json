@@ -18,7 +18,7 @@
     "persist": "UmiOCR-data\\.settings",
     "checkver": {
         "github": "https://github.com/hiroi-sora/Umi-OCR",
-        "regex": "releases/tag/v([\\d.]+)"
+        "regex": "v([\\d.]+)"
     },
     "autoupdate": {
         "url": "https://github.com/hiroi-sora/Umi-OCR/releases/download/v$version/Umi-OCR_Paddle_v$version.7z.exe#dl.7z",
