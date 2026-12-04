@@ -6,6 +6,24 @@
     "url": "https://github.com/builtbybel/FluentCleaner/releases/download/26.12.04/FluentCleaner-win-x64.zip",
     "hash": "12db368e3a5296aa0c9e2285a3125674cae6624bd9cc92e617477c7151d5a05a",
     "extract_dir": "FluentCleaner-win-x64",
+    "pre_install": [
+        "if (-not (Test-Path \"$persist_dir\\settings.json\") -and (Test-Path \"$env:APPDATA\\FluentCleaner\\settings.json\")) {",
+        "    info \"Migrating legacy settings from '$env:APPDATA\\FluentCleaner\\settings.json' to '$dir\\settings.json'\"",
+        "    Move-Item \"$env:APPDATA\\FluentCleaner\\settings.json\" \"$dir\\settings.json\" -Force",
+        "}",
+        "# Winapp2.ini is excluded from persistence because it is updated together with the app",
+        "'settings.json', 'Winapp3.ini', 'Winappx.ini' | ForEach-Object {",
+        "    if ((-not (Test-Path \"$persist_dir\\$_\")) -and (-not (Test-Path \"$dir\\$_\"))) {",
+        "        [System.IO.File]::WriteAllText((Join-Path -Path $dir -ChildPath $_), '', [System.Text.UTF8Encoding]::new($false))",
+        "    }",
+        "}"
+    ],
+    "persist": [
+        "Custom",
+        "settings.json",
+        "Winapp3.ini",
+        "Winappx.ini"
+    ],
     "bin": "FCleaner.exe",
     "shortcuts": [
         [

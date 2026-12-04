@@ -15,9 +15,8 @@
     },
     "installer": {
         "script": [
-            "Expand-7ZipArchive \"$dir\\$fname\" -Removal",
-            "Expand-7ZipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\" -Removal",
-            "Remove-Item \"$dir\\`$PLUGINSDIR\",\"$dir\\`$R0\" -Force -Recurse"
+            "Get-Item \"$dir\\`$PLUGINSDIR\\app-*.7z\" | Expand-7zipArchive -DestinationPath \"$dir\" -Removal",
+            "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse -Force -ErrorAction SilentlyContinue"
         ]
     },
     "shortcuts": [

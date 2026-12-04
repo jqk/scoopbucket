@@ -3,6 +3,15 @@
     "description": "Instant file search integration for the Windows taskbar powered by Everything.",
     "homepage": "https://github.com/srwi/EverythingToolbar",
     "license": "MIT",
+    "suggest": {
+        "everything": "extras/everything",
+        ".NET Desktop Runtime 8.0": "versions/windowsdesktop-runtime-8.0"
+    },
+    "innosetup": true,
+    "pre_install": [
+        "Get-ChildItem -Path $dir -Include '*,1*' -Recurse | Rename-Item -NewName { $_.Name -replace ',1\\.', '.' }",
+        "Get-ChildItem -Path $dir -Include '*,2*' -Recurse | Remove-Item -Recurse -Force -ErrorAction SilentlyContinue"
+    ],
     "architecture": {
         "64bit": {
             "url": "https://github.com/srwi/EverythingToolbar/releases/download/3.5.1/EverythingToolbar-3.5.1-x64.exe",
@@ -13,10 +22,10 @@
             "hash": "5794fbde2bf2d304eb6b5e07c849dee21ae2fdac2798ec5023fb1bd2f997bb4f"
         }
     },
-    "bin": "EverythingToolbar\\EverythingToolbar.Launcher.exe",
+    "bin": "EverythingToolbar.Launcher.exe",
     "shortcuts": [
         [
-            "EverythingToolbar\\EverythingToolbar.Launcher.exe",
+            "EverythingToolbar.Launcher.exe",
             "EverythingToolbar"
         ]
     ],

@@ -3,6 +3,9 @@
     "description": "AI-assisted Windows maintenance CLI/TUI — sift junk, analyze disks, manage apps, updates and files.",
     "homepage": "https://github.com/Vortrix5/sifty",
     "license": "MIT",
+    "suggest": {
+        "Ollama": "extras/ollama-full"
+    },
     "architecture": {
         "64bit": {
             "url": "https://github.com/Vortrix5/sifty/releases/download/v0.10.0/sifty.exe",

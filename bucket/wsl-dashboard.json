@@ -6,6 +6,9 @@
         "identifier": "MIT",
         "url": "https://github.com/owu/wsl-dashboard/blob/master/LICENSE"
     },
+    "suggest": {
+        "vcredist": "extras/vcredist2022"
+    },
     "architecture": {
         "64bit": {
             "url": "https://github.com/owu/wsl-dashboard/releases/download/v0.14.0/wsldashboard.0.14.0.portable.x64.zip",

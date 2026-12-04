@@ -11,7 +11,14 @@
             "Expand-7zipArchive -Path \"$dir\\`$PLUGINSDIR\\app-64.7z\" -DestinationPath $dir"
         ]
     },
-    "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\" -Force -Recurse",
+    "post_install": [
+        "Remove-Item \"$dir\\`$*\" -Force -Recurse",
+        "# Disable built-in update mechanism to prevent conflicts with Scoop-managed updates",
+        "$yaml = \"$dir\\resources\\app-update.yml\"",
+        "if (Test-Path $yaml) {",
+        "    (Get-Content $yaml -Encoding ASCII).replace('publishAutoUpdate: true', 'publishAutoUpdate: false') | Set-Content $yaml -Encoding ASCII",
+        "}"
+    ],
     "shortcuts": [
         [
             "Recordly.exe",

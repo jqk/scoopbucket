@@ -3,6 +3,9 @@
     "description": "A modern lightweight cross-platform Redis desktop manager.",
     "homepage": "https://github.com/tiny-craft/tiny-rdm",
     "license": "GPL-3.0-only",
+    "suggest": {
+        "Microsoft Edge WebView2": "extras/webview2"
+    },
     "architecture": {
         "64bit": {
             "url": "https://github.com/tiny-craft/tiny-rdm/releases/download/v1.2.7/TinyRDM_Portable_1.2.7_windows_x64.zip",

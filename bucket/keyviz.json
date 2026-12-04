@@ -3,6 +3,11 @@
     "description": "Keyviz is a free and open-source software to visualize your ⌨️ keystrokes in realtime.",
     "homepage": "https://github.com/mulaRahul/keyviz",
     "license": "Apache 2.0",
+    "suggest": {
+        "vcredist": "extras/vcredist2022",
+        "Microsoft Edge WebView2": "extras/webview2"
+    },
+    "extract_dir": "PFiles\\keyviz",
     "url": "https://github.com/mulaRahul/keyviz/releases/download/v2.1.2/keyviz_2.1.2_windows.msi",
     "hash": "b7f811e7b354d5be6830eba2130d95207ff2638fa4848b7606afd308a6144973",
     "bin": "keyviz.exe",
@@ -12,9 +17,6 @@
             "Key Vizard"
         ]
     ],
-    "installer": {
-        "script": "Rename-Item \"$dir\\keyviz-v$version-portable.exe\" \"$dir\\keyviz.exe\""
-    },
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/mulaRahul/keyviz/releases/download/v$version/keyviz_$version_windows.msi"

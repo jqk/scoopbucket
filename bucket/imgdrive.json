@@ -5,10 +5,24 @@
     "license": "Freeware",
     "url": "https://download.yubsoft.com/imgdrive_2.3.1_portable.zip",
     "hash": "bd3d30465801ce96f58fe865f1bdd013364451305caf3a2a7d52d6875f68015c",
+    "architecture": {
+        "32bit": {
+            "extract_dir": "imgdrive_x86"
+        },
+        "64bit": {
+            "extract_dir": "imgdrive_x64"
+        },
+        "arm64": {
+            "extract_dir": "imgdrive_arm64"
+        }
+    },
+    "pre_install": "if (!(Test-Path \"$persist_dir\\imgdrive.ini\")) { Set-Content -Encoding ASCII -Path \"$dir\\imgdrive.ini\" -Value $null }",
+    "persist": "imgdrive.ini",
+    "bin": "imgdrive.exe",
     "shortcuts": [
         [
-            "imgdriveportable.exe",
-            "Image Drive"
+            "imgdrive.exe",
+            "ImgDrive"
         ]
     ],
     "checkver": {
