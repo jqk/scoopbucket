@@ -1,5 +1,5 @@
 {
-    "version": "0.3.1",
+    "version": "0.3.2",
     "description": "Tiny, fast container runtime for Windows, macOS and Linux; a Docker Desktop replacement driven by the docker CLI.",
     "homepage": "https://github.com/libracoder/kiri",
     "license": "Apache-2.0",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/libracoder/kiri/releases/download/v0.3.1/Kiri-0.3.1-x86_64.msi",
-            "hash": "a1a8c2c5d598315d18747bd6faa25c386cdd807e7ee422b44aa7a68433f6c3f0"
+            "url": "https://github.com/libracoder/kiri/releases/download/v0.3.2/Kiri-0.3.2-x86_64.msi",
+            "hash": "b430f15f1100da0bc9a2dea43f6bf10256670af2a192881d333863dfdb71e50f"
         },
         "arm64": {
-            "url": "https://github.com/libracoder/kiri/releases/download/v0.3.1/Kiri-0.3.1-arm64.msi",
-            "hash": "570a8f6b1fee29499385b6370fabc7438a7b588db1f5b730fcf0a2904498aed8"
+            "url": "https://github.com/libracoder/kiri/releases/download/v0.3.2/Kiri-0.3.2-arm64.msi",
+            "hash": "14ce9f329cec226d1ba1ddae55d3c29d966a6365af555016d54d41ac7bfe5910"
         }
     },
     "extract_dir": "LocalApp\\Kiri",
