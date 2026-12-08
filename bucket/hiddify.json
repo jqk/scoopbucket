@@ -1,0 +1,31 @@
+{
+    "version": "5.9.15",
+    "description": "Multi-platform auto-proxy client supporting Sing-box, Xray, TUIC, Hysteria, Reality, Trojan, SSH, etc.",
+    "homepage": "https://hiddify.com",
+    "license": {
+        "identifier": "GPL-3.0-only",
+        "url": "https://github.com/hiddify/hiddify-app/blob/main/LICENSE.md"
+    },
+    "notes": "This is the portable build: profiles and settings are kept in hiddify_portable_data next to the program and persisted by Scoop. The app can not update itself, so upgrade with 'scoop update hiddify'.",
+    "url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Windows-Portable-x64.zip",
+    "hash": "3b1b15ba141dfc6103a6f0b11c11c845bcb3aad6fb0644376433006a31c9bcef",
+    "extract_dir": "Hiddify",
+    "bin": "HiddifyCore.exe",
+    "shortcuts": [
+        [
+            "Hiddify.exe",
+            "Hiddify"
+        ]
+    ],
+    "persist": "hiddify_portable_data",
+    "checkver": {
+        "github": "https://github.com/hiddify/hiddify-app"
+    },
+    "autoupdate": {
+        "url": "https://github.com/hiddify/hiddify-app/releases/download/v$version/Hiddify-Windows-Portable-x64.zip",
+        "hash": {
+            "url": "https://api.github.com/repos/hiddify/hiddify-app/releases/latest",
+            "regex": "(?s)Hiddify-Windows-Portable-x64\\.zip\"[\\s\\S]*?\"digest\"\\s*:\\s*\"sha256:([a-f0-9]{64})"
+        }
+    }
+}
