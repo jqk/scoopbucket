@@ -1,10 +1,10 @@
 {
-    "version": "6.28.0",
+    "version": "6.29.2",
     "description": "A vedio player just for learning English.",
     "homepage": "https://github.com/solidSpoon/DashPlayer",
     "license": "MIT",
-    "url": "https://github.com/solidSpoon/DashPlayer/releases/download/v6.28.0/DashPlayer-6.28.0.setup.exe",
-    "hash": "72326f13d1949f15f21606747742070e1f2455586b2cfb582b5717fbeac5d1b5",
+    "url": "https://github.com/solidSpoon/DashPlayer/releases/download/v6.29.2/DashPlayer-6.29.2.setup.exe",
+    "hash": "6220071c77eb84e272187b25dfecf2846eab265fad95739fa1226d1c0329469b",
     "installer": {
         "script": [
             "Expand-7zipArchive -Path \"$dir\\$fname\" -Removal",
