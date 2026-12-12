@@ -1,10 +1,10 @@
 {
-    "version": "1.4.0",
+    "version": "2.0.0",
     "description": "Recordly - A desktop recording application",
     "homepage": "https://github.com/webadderallorg/Recordly",
     "license": "MIT",
-    "url": "https://github.com/webadderallorg/Recordly/releases/download/v1.4.0/Recordly-windows-x64.exe",
-    "hash": "08f20bafb0d6cf82399b6e4d8d12f58cbf1821a1d93abdd1e944bb9727b66b20",
+    "url": "https://github.com/webadderallorg/Recordly/releases/download/v2.0.0/Recordly-windows-x64.exe",
+    "hash": "1f5ebfc2a6f5448f4266ebfd4c97f7f4eff14285140298b16aae9bc6519cc834",
     "installer": {
         "script": [
             "Expand-7zipArchive -Path \"$dir\\$fname\" -Removal",
