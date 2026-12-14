@@ -1,16 +1,16 @@
 {
-    "version": "0.1.6",
+    "version": "0.1.7",
     "description": "Android-PC companion app: notifications, messages, calls, clipboard, files, screen mirroring and phone apps in windows, local-first and end-to-end encrypted.",
     "homepage": "https://github.com/thtbee/nectarlink",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/thtbee/nectarlink/releases/download/v0.1.6/Nectarlink-0.1.6-x64-setup.exe",
-            "hash": "9251b13534eaae1cbc1b8e8bf900e786be587f334f52fb42518932bc1366a81b"
+            "url": "https://github.com/thtbee/nectarlink/releases/download/v0.1.7/Nectarlink-0.1.7-x64-setup.exe",
+            "hash": "099213ad4d6e3cafce48e3088c439e3ce17ecc478dded81e546bf52f86f06617"
         },
         "arm64": {
-            "url": "https://github.com/thtbee/nectarlink/releases/download/v0.1.6/Nectarlink-0.1.6-arm64-setup.exe",
-            "hash": "200ea01e5707f167d621ee0e35111c622c1f538918223bd9ce1cbe3bae8a39ce"
+            "url": "https://github.com/thtbee/nectarlink/releases/download/v0.1.7/Nectarlink-0.1.7-arm64-setup.exe",
+            "hash": "12c06584d41593359c7c86f15d1dddf3c7c32c3a4444805724a67fef9db79cf9"
         }
     },
     "pre_install": [
