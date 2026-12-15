@@ -1,10 +1,10 @@
 {
-    "version": "3.5.0",
+    "version": "3.6.0",
     "description": "Vedio download tool.",
-    "homepage": "https://github.com/caorushizi/mediago",
+    "homepage": "https://github.com/mediago-dev/mediago",
     "license": "Freeware",
-    "url": "https://github.com/caorushizi/mediago/releases/download/v3.5.0/mediago-community-portable-win32-x64-3.5.0.exe",
-    "hash": "dd4f98b208258c56e9f3e8549a75d84119065571163c3f4e709f122f1a1b45fd",
+    "url": "https://github.com/mediago-dev/mediago/releases/download/v3.6.0/mediago-portable-win32-x64-3.6.0.exe",
+    "hash": "37ca622d729d499d377ca4be27a85682b0459a34abd911703f27622aab12bb04",
     "installer": {
         "script": [
             "Expand-7zipArchive -Path \"$dir\\$fname\" -Removal",
@@ -19,8 +19,10 @@
             "Media Go"
         ]
     ],
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/mediago-dev/mediago"
+    },
     "autoupdate": {
-        "url": "https://github.com/caorushizi/mediago/releases/download/v$version/mediago-community-portable-win32-x64-$version.exe"
+        "url": "https://github.com/mediago-dev/mediago/releases/download/v$version/mediago-portable-win32-x64-$version.exe"
     }
 }
