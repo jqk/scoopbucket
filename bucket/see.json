@@ -1,0 +1,42 @@
+{
+    "version": "0.4.0",
+    "description": "A native, web-view-free code editor and reader with file tree, tabs, search, Git, and a terminal.",
+    "homepage": "https://github.com/wibus-wee/see",
+    "license": "Proprietary",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/wibus-wee/see/releases/download/v0.4.0/see-0.4.0-windows-amd64.tar.gz",
+            "hash": "93c4251009a404b6f16870cdcf49fbcf43265d6297d197ceec29db14e44aaf68"
+        },
+        "arm64": {
+            "url": "https://github.com/wibus-wee/see/releases/download/v0.4.0/see-0.4.0-windows-arm64.tar.gz",
+            "hash": "f3e38376847a376786425e3668caf7dbc82e218d7ededf4dcbd421ed383297a6"
+        }
+    },
+    "bin": "See.exe",
+    "shortcuts": [
+        [
+            "See.exe",
+            "See"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/wibus-wee/see/releases/download/v$version/see-$version-windows-amd64.tar.gz",
+                "hash": {
+                    "url": "https://api.github.com/repos/wibus-wee/see/releases/latest",
+                    "regex": "(?s)see-[0-9.]+-windows-amd64\\.tar\\.gz\"[\\s\\S]*?\"digest\"\\s*:\\s*\"sha256:([a-f0-9]{64})"
+                }
+            },
+            "arm64": {
+                "url": "https://github.com/wibus-wee/see/releases/download/v$version/see-$version-windows-arm64.tar.gz",
+                "hash": {
+                    "url": "https://api.github.com/repos/wibus-wee/see/releases/latest",
+                    "regex": "(?s)see-[0-9.]+-windows-arm64\\.tar\\.gz\"[\\s\\S]*?\"digest\"\\s*:\\s*\"sha256:([a-f0-9]{64})"
+                }
+            }
+        }
+    }
+}
