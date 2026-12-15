@@ -1,11 +1,11 @@
 {
-    "version": "1.0.62",
+    "version": "1.0.64",
     "description": "A modern file manager for Windows that makes browsing, searching and organizing files easier.",
     "homepage": "https://github.com/jimmgreen/pulse",
     "license": "Apache-2.0",
     "depends": "7zip",
-    "url": "https://github.com/jimmgreen/pulse/releases/download/v1.0.62/PulseSetup-1.0.62.exe",
-    "hash": "951b5d2a88418965638189da08a2d8fb17e53fc5a5298f4be8e5e49ed1a9e117",
+    "url": "https://github.com/jimmgreen/pulse/releases/download/v1.0.64/PulseSetup-1.0.64.exe",
+    "hash": "7f7c78a87178ea54b7ba20e95a5d4464079ef0538b8d2affc7f7ae5214200d2d",
     "pre_install": [
         "$setup = (Get-Item \"$dir\\PulseSetup-*.exe\").FullName",
         "7z x -y \"-o$dir\\_ppkm\" \"$setup\" | Out-Null",
