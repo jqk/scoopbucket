@@ -1,14 +1,12 @@
 {
-    "version": "1.3.1",
+    "version": "1.3.2",
     "description": "Windows x64 offline table recognition tool that converts images and PDFs into editable Excel spreadsheets.",
     "homepage": "https://github.com/x500x/Snap2Excel-PP",
     "license": "Apache-2.0",
-    "url": "https://github.com/x500x/Snap2Excel-PP/releases/download/v1.3.1/Snap2Excel-PP-win64.zip",
-    "hash": "34eb385896fa28a01add3629cf540f9f41045b5325ee37048448a0c8aba31c3d",
-    "extract_dir": "Snap2Excel-PP-1.3.1",
-    "pre_install": [
-        "if (!(Test-Path \"$dir\\settings.json\")) { Set-Content -Path \"$dir\\settings.json\" -Value '{}' -Encoding Ascii }"
-    ],
+    "url": "https://github.com/x500x/Snap2Excel-PP/releases/download/v1.3.2/Snap2Excel-PP-win64.zip",
+    "hash": "620b865531822bfd2cc035efd63e7cb1e2ee9cd8a3fa130fbb7e3650910b0126",
+    "extract_dir": "Snap2Excel-PP-1.3.2",
+    "pre_install": "if (!(Test-Path \"$dir\\settings.json\")) { Set-Content -Path \"$dir\\settings.json\" -Value '{}' -Encoding Ascii }",
     "bin": "Snap2Excel-PP.exe",
     "shortcuts": [
         [
