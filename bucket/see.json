@@ -1,16 +1,16 @@
 {
-    "version": "0.4.2",
+    "version": "0.4.3",
     "description": "A native, web-view-free code editor and reader with file tree, tabs, search, Git, and a terminal.",
     "homepage": "https://github.com/wibus-wee/see",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/wibus-wee/see/releases/download/v0.4.2/see-0.4.2-windows-amd64.tar.gz",
-            "hash": "73fadc8316763ba14493c4d74802d6cc820298d015a9f42af0757108184357e3"
+            "url": "https://github.com/wibus-wee/see/releases/download/v0.4.3/see-0.4.3-windows-amd64.tar.gz",
+            "hash": "fdaef38491e6cc78da9824f3d57e766b5cb5731440fbe4f8b65032b4c687c117"
         },
         "arm64": {
-            "url": "https://github.com/wibus-wee/see/releases/download/v0.4.2/see-0.4.2-windows-arm64.tar.gz",
-            "hash": "ce54dadcda92dfd23671d4ce1bc0daeb772ed762e34249401f8aad3d27e92297"
+            "url": "https://github.com/wibus-wee/see/releases/download/v0.4.3/see-0.4.3-windows-arm64.tar.gz",
+            "hash": "9dfc237ed8cf65bbb67daa6e2cd497f1b0e4dff7d40944eb60b2515d924603f2"
         }
     },
     "bin": "See.exe",
