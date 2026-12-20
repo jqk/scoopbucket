@@ -1,5 +1,5 @@
 {
-    "version": "0.6.0",
+    "version": "0.6.1",
     "description": "Open-source download manager written in pure Rust for Windows, Mac and Linux",
     "homepage": "https://github.com/anefzaoui/misterdownloadmanager",
     "license": "GPL-3.0",
@@ -9,9 +9,9 @@
         "The installer's optional torrent/magnet file associations and startup entry are not created; both can be switched on in Options.",
         "Upstream notes that these early builds are not code-signed yet, so SmartScreen or antivirus warnings are expected."
     ],
-    "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-x64.zip",
-    "hash": "b3b95f18c18631f77d4a358eee6fbb61e39232d12221ea840576a3794605926e",
-    "extract_dir": "MisterDownloadManager-0.6.0-x64",
+    "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.1/MisterDownloadManager-0.6.1-x64.zip",
+    "hash": "c9e0355962ec1cce19c3f9cb16e202f67f5c6806c0ef8baa6ab377a2d7c677d1",
+    "extract_dir": "MisterDownloadManager-0.6.1-x64",
     "bin": [
         "misterdownloadmanager.exe",
         "misterdownloadmanager-cli.exe"
