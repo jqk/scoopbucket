@@ -1,10 +1,10 @@
 {
-    "version": "0.4.1",
+    "version": "0.4.2",
     "description": "Open-source native Rust desktop control agent (an alternative to OpenAI Skydive) that drives the desktop by text or voice with any model, and doubles as a stdio MCP server for coding agents.",
     "homepage": "https://lymvista.github.io/DeskDive/",
     "license": "MIT|Apache-2.0",
-    "url": "https://github.com/lymvista/DeskDive/releases/download/v0.4.1/deskdive-x86_64-pc-windows-msvc.zip",
-    "hash": "17aafd418e6fd279a26078e4aff93f73de8f506dd3487e52297969a61e2df9fa",
+    "url": "https://github.com/lymvista/DeskDive/releases/download/v0.4.2/deskdive-x86_64-pc-windows-msvc.zip",
+    "hash": "1f327ca41c5c63f5c1246e41d80a4d2813bb3d4949fbf4a8949c67f90bc01003",
     "bin": "deskdive.exe",
     "checkver": {
         "github": "https://github.com/lymvista/DeskDive"
