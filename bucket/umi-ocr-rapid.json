@@ -35,8 +35,7 @@
         "}"
     ],
     "checkver": {
-        "github": "https://github.com/hiroi-sora/Umi-OCR",
-        "regex": "releases/tag/v([\\d.]+)"
+        "github": "https://github.com/hiroi-sora/Umi-OCR"
     },
     "autoupdate": {
         "url": "https://github.com/hiroi-sora/Umi-OCR/releases/download/v$version/Umi-OCR_Rapid_v$version.7z.exe#dl.7z",

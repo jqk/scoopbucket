@@ -13,8 +13,7 @@
         ]
     ],
     "checkver": {
-        "github": "https://github.com/shadow1ng/fscan",
-        "regex": "/releases/tag/(?:v|V)?([\\w.-]+)"
+        "github": "https://github.com/shadow1ng/fscan"
     },
     "autoupdate": {
         "hash": {
