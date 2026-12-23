@@ -51,12 +51,13 @@
         "lib\\fileu_win32.conf"
     ],
     "checkver": {
-        "github": "https://github.com/filecxx/FileCentipede"
+        "url": "https://github.com/filecxx/FileCentipede/releases.atom",
+        "regex": "Repository/\\d+/(?<tag>v?([\\d.]+))<"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/filecxx/FileCentipede/releases/download/$version/filecxx_$majorVersion.$minorVersion_win_x64.zip"
+                "url": "https://github.com/filecxx/FileCentipede/releases/download/$matchTag/filecxx_$majorVersion.$minorVersion_win_x64.zip"
             }
         }
     }
