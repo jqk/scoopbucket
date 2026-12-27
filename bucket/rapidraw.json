@@ -1,16 +1,16 @@
 {
-    "version": "1.7.4",
+    "version": "1.7.5",
     "description": "An AI-powered RAW image editor with depth masking and inpainting",
     "homepage": "https://github.com/CyberTimon/RapidRAW",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.4/01_RapidRAW_v1.7.4_windows_x64.exe",
-            "hash": "94bd76d09fc30f08b8a04eff464428cdf992de4a64993c157b88e09461cb0df0"
+            "url": "https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.5/01_RapidRAW_v1.7.5_windows_x64.exe",
+            "hash": "72b605a417ce9351c5f2cf7518983e5967c86426940763285ff10525c4b5c49d"
         },
         "arm64": {
-            "url": "https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.4/01_RapidRAW_v1.7.4_windows-11-arm_arm64.exe",
-            "hash": "29f5c5762f2abe30af11039e7c9e7c9c68105e850d3883979d3c49048d5ec3b5"
+            "url": "https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.5/01_RapidRAW_v1.7.5_windows-11-arm_arm64.exe",
+            "hash": "9af0f784bc57c142c5b11696f5e084c48060c8be95ad9df35fa528f7263c9945"
         }
     },
     "installer": {
