@@ -1,13 +1,13 @@
 {
-    "version": "0.27.0",
+    "version": "0.28.0",
     "description": "Multi-project management workbench for individual developers: projects, requirements, bugs, ideas, version iterations and an Obsidian knowledge base, with project data exposed to agents over MCP (non-commercial license)",
     "homepage": "https://github.com/taokoplay/FishBone",
     "license": {
         "identifier": "FishBone Non-Commercial License",
         "url": "https://github.com/taokoplay/FishBone/blob/main/LICENSE"
     },
-    "url": "https://github.com/taokoplay/FishBone/releases/download/v0.27.0/FishBone-0.27.0-win.zip",
-    "hash": "e5f596b9398423edb4bb1704d1ac960c39d0636a74e108970c52aa5d4ee0913d",
+    "url": "https://github.com/taokoplay/FishBone/releases/download/v0.28.0/FishBone-0.28.0-win.zip",
+    "hash": "2c3f7a258c9330ac0cdae3ecafe89f9f18cd207e8bda541e114975e93a9b65ec",
     "pre_install": "Remove-Item \"$dir\\resources\\app-update.yml\" -Force -Recurse -ErrorAction SilentlyContinue",
     "shortcuts": [
         [
