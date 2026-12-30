@@ -1,10 +1,10 @@
 {
-    "version": "2.3.0",
+    "version": "2.4.0",
     "description": "A modern, open-source file manager (explorer / browser) app for Windows and Linux.",
     "homepage": "https://github.com/aleksey-hoffman/sigma-file-manager",
     "license": "GPL-3.0",
-    "url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v2.3.0/Sigma-File-Manager-2.3.0-windows-setup.exe",
-    "hash": "880cfdcad404120476da81bf1594b03fb35f48537a91f99c0fce5ea805fe7793",
+    "url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v2.4.0/Sigma-File-Manager-2.4.0-windows-setup.exe",
+    "hash": "5ddb18e21ce57314a2e1dde41572b0e175bc0a8a992474db177e31ff7d440c0d",
     "pre_install": [
         "$setup = (Get-Item \"$dir\\Sigma-File-Manager-*-windows-setup.exe\").FullName",
         "Expand-7zipArchive -Path $setup -DestinationPath \"$dir\" -Removal"
