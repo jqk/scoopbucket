@@ -1,16 +1,16 @@
 {
-    "version": "3.1.3",
+    "version": "4.0.0",
     "description": "A resource downloader",
     "homepage": "https://github.com/putyy/res-downloader",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/putyy/res-downloader/releases/download/3.1.3/res-downloader_3.1.3_win_amd64.exe",
-            "hash": "6c5d7c8107f6477b5e8f668171cfd328f7d02f763fc39e3d95caa4e7682384cb"
+            "url": "https://github.com/putyy/res-downloader/releases/download/4.0.0/res-downloader_4.0.0_win_amd64.exe",
+            "hash": "68231c3307481f26ae2a05892c113eb1802a8b32b8e70647a971ad6670dbf40e"
         },
         "arm64": {
-            "url": "https://github.com/putyy/res-downloader/releases/download/3.1.3/res-downloader_3.1.3_win_arm64.exe",
-            "hash": "c30e202d1991562c13ba5f860b011a8838923395381d5e949e3a7f4d6e41f52a"
+            "url": "https://github.com/putyy/res-downloader/releases/download/4.0.0/res-downloader_4.0.0_win_arm64.exe",
+            "hash": "ebdf2a8d27d241ca4d49dbe1c86bb13120aa8aaa2f0d4d75558ee65d871bfd10"
         }
     },
     "installer": {
