@@ -1,12 +1,12 @@
 {
-    "version": "0.7.1",
+    "version": "0.7.2",
     "description": "A safety-first macOS and Windows cleaner: junk rules, space analysis, AI tool & skill cleanup, app updater.",
     "homepage": "https://github.com/echoVic/cleanzo",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/echoVic/cleanzo/releases/download/v0.7.1/cleanzo-0.7.1-windows-amd64.tar.gz",
-            "hash": "6503d34cc209fb72051ef4212096bfc53db4246613f92a4cdaa388f217910da7"
+            "url": "https://github.com/echoVic/cleanzo/releases/download/v0.7.2/cleanzo-0.7.2-windows-amd64.tar.gz",
+            "hash": "cc54d89e8a128cafeac3990b39df93deaad2de4f05b69ece4f86829b7117ce13"
         }
     },
     "bin": "Cleanzo.exe",
