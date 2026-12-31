@@ -1,10 +1,10 @@
 {
-    "version": "0.14.8",
+    "version": "0.14.9",
     "description": "Pure-Rust local AI gateway for Claude Code, Codex, OpenCode and Gemini CLI: provider pools, failover groups, per-task budgets and cost tracking, with a desktop tray app.",
     "homepage": "https://github.com/wnzai/magpie-rust",
     "license": "MIT",
-    "url": "https://github.com/wnzai/magpie-rust/releases/download/v0.14.8/magpie-rust-desktop-windows-x64.exe",
-    "hash": "48f1d9624625e0d07e302583170d6f2345e33b34734405f818186c6687c53e17",
+    "url": "https://github.com/wnzai/magpie-rust/releases/download/v0.14.9/magpie-rust-desktop-windows-x64.exe",
+    "hash": "7bafd1a5db47b7a8eac41a99a95fa275f0f4ff2841089bfa15862245981d0360",
     "installer": {
         "script": [
             "Expand-7zipArchive -Path \"$dir\\$fname\" -Removal",
