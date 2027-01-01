@@ -1,11 +1,11 @@
 {
-    "version": "1.8.1",
+    "version": "1.9.0",
     "description": "Fast, native code editor and agent workspace. A Zed fork with coding agents built in.",
     "homepage": "https://github.com/dstrml/wu",
     "license": "GPL-3.0-or-later",
     "notes": "Please manually disable Wu's auto-update feature in the settings to prevent the updater from installing the program in unintended locations.",
-    "url": "https://github.com/dstrml/wu/releases/download/v1.8.1/Wu-x86_64.exe",
-    "hash": "b03310970b0a5fad831e4348994a147402013a98ca95392abd2708e372338139",
+    "url": "https://github.com/dstrml/wu/releases/download/v1.9.0/Wu-x86_64.exe",
+    "hash": "cfab80550d616a1de60996324a2d5de305ea4b7499626047ecac583a1e2f7958",
     "installer": {
         "script": [
             "Expand-InnoArchive -Path \"$dir\\$fname\" -ExtractDir '{app}'",
