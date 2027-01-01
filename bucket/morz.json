@@ -1,10 +1,10 @@
 {
-    "version": "0.2.2",
+    "version": "0.2.3",
     "description": "WYSIWYG Markdown editor built with Rust and Tauri 2, offering a Typora-style writing experience with Obsidian-style wiki links and syntax.",
     "homepage": "https://morz.app",
     "license": "MIT",
-    "url": "https://github.com/cumany/Morz/releases/download/v0.2.2/Morz_0.2.2_portable.zip",
-    "hash": "24da1e39e2350cf4db7f2e19230c7c20bd92f39f93eb22667938df6627fddb75",
+    "url": "https://github.com/cumany/Morz/releases/download/v0.2.3/Morz_0.2.3_portable.zip",
+    "hash": "fcc3120b6741a3f8be4664c3d49f099e05509453b21f1586c4df0ea564d850bf",
     "bin": "morz.exe",
     "shortcuts": [
         [
