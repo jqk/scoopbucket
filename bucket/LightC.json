@@ -1,10 +1,10 @@
 {
-    "version": "2.20.3",
+    "version": "2.20.4",
     "description": "A lightweight and refined AI code assistant",
     "homepage": "https://github.com/Chunyu33/light-c",
     "license": "MIT",
-    "url": "https://github.com/Chunyu33/light-c/releases/download/v2.20.3/LightC_2.20.3_x64-setup.exe",
-    "hash": "bda6fd6993910c9b0c6e35837e84e29d9ce881fbb79130e62d69c7edaffaf131",
+    "url": "https://github.com/Chunyu33/light-c/releases/download/v2.20.4/LightC_2.20.4_x64-setup.exe",
+    "hash": "a0f3ee55a4267cb2490478c056cc7e7097bb2cc55f5f55cb5ee754cef2602c5c",
     "installer": {
         "script": [
             "Expand-7zipArchive -Path \"$dir\\$fname\" -Removal",
