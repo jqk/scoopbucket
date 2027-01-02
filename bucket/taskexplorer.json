@@ -1,13 +1,13 @@
 {
-    "version": "2.1.1",
+    "version": "2.2.0",
     "description": "Powerful task manager and process inspector tool",
     "homepage": "https://github.com/DavidXanatos/TaskExplorer",
     "license": {
         "identifier": "MIT",
         "url": "https://github.com/DavidXanatos/TaskExplorer/blob/master/LICENSE"
     },
-    "url": "https://github.com/DavidXanatos/TaskExplorer/releases/download/v2.1.1/TaskExplorer-v2.1.1.exe",
-    "hash": "01c5fafaa6cbc677bf31090fdfc19aa6ed0720c8c4748098f34fd49315847b9c",
+    "url": "https://github.com/DavidXanatos/TaskExplorer/releases/download/v2.2.0/TaskExplorer-v2.2.0.exe",
+    "hash": "b4c29175d8b89b0a1cae6152643e1cef645b463db3778e42e1d6735317eeee00",
     "innosetup": true,
     "bin": "TaskExplorer.exe",
     "shortcuts": [
