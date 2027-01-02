@@ -1,10 +1,10 @@
 {
     "homepage": "https://github.com/Arman19941113/rename-photos",
     "description": "A cross-platform desktop-app for renaming photos using EXIF data.",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "license": "MIT",
-    "url": "https://github.com/Arman19941113/rename-photos/releases/download/v1.2.0/Rename.Photos_1.2.0_x64-setup.exe#/dl.7z",
-    "hash": "22567f80dd03c9d5a560afedf5075fdd7e70c71d429475109f9dcf2a2c0d663a",
+    "url": "https://github.com/Arman19941113/rename-photos/releases/download/v1.2.1/Rename.Photos_1.2.1_x64-setup.exe#/dl.7z",
+    "hash": "b6c7da9a3d6ee7fdf588887362af6685d6da06b0151371b32666307b792e7598",
     "post_install": [
         "Remove-Item \"$dir\\`$PLUGINSDIR\" -Force -Recurse",
         "Remove-Item \"$dir\\uninstall.exe\" -Force"
