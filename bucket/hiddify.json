@@ -1,5 +1,5 @@
 {
-    "version": "6.4.0",
+    "version": "6.5.0",
     "description": "Multi-platform auto-proxy client supporting Sing-box, Xray, TUIC, Hysteria, Reality, Trojan, SSH, etc.",
     "homepage": "https://hiddify.com",
     "license": {
@@ -7,8 +7,8 @@
         "url": "https://github.com/hiddify/hiddify-app/blob/main/LICENSE.md"
     },
     "notes": "This is the portable build: profiles and settings are kept in hiddify_portable_data next to the program and persisted by Scoop. The app can not update itself, so upgrade with 'scoop update hiddify'.",
-    "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Windows-Portable-x64.zip",
-    "hash": "109d20e85f72cc7539ffd6fcfbf1b30073b40767384e7f0f34d4f6e9cd72f233",
+    "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Windows-Portable-x64.zip",
+    "hash": "0efbd6470a9b68316db2d4309e49e357f767244f2c0d62ab1963409c4da4347b",
     "extract_dir": "Hiddify",
     "bin": "HiddifyCore.exe",
     "shortcuts": [
