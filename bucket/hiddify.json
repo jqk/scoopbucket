@@ -6,18 +6,18 @@
         "identifier": "GPL-3.0-only",
         "url": "https://github.com/hiddify/hiddify-app/blob/main/LICENSE.md"
     },
-    "notes": "This is the portable build: profiles and settings are kept in hiddify_portable_data next to the program and persisted by Scoop. The app can not update itself, so upgrade with 'scoop update hiddify'.",
+    "notes": "This is the portable build: profiles and settings are kept in the 'data' folder next to the program (sibling of 'app') and persisted by Scoop. The app can not update itself, so upgrade with 'scoop update hiddify'.",
     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Windows-Portable-x64.zip",
     "hash": "0efbd6470a9b68316db2d4309e49e357f767244f2c0d62ab1963409c4da4347b",
     "extract_dir": "Hiddify",
-    "bin": "HiddifyCore.exe",
+    "bin": "app\\HiddifyCore.exe",
     "shortcuts": [
         [
             "Hiddify.exe",
             "Hiddify"
         ]
     ],
-    "persist": "hiddify_portable_data",
+    "persist": "data",
     "checkver": {
         "github": "https://github.com/hiddify/hiddify-app"
     },
